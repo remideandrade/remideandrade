@@ -2,7 +2,7 @@
 
 **TSSR · Administration systèmes et réseaux · Cybersécurité**
 
-🔗 [LinkedIn](https://www.linkedin.com/in/remi-de-andrade/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-R%C3%A9mi_De_Andrade-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/remi-de-andrade/) ![Localisation](https://img.shields.io/badge/%F0%9F%93%8D_%C3%89vian--les--Bains,_Haute--Savoie-France-6c6c6c?style=flat-square)
 
 ---
 
