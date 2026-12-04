@@ -25,12 +25,6 @@ Ma progression passe par la pratique : un lab monté sur un homelab Proxmox et u
 | **Virtualisation et homelab** | Proxmox VE · VirtualBox · Pi-hole |
 | **Linux et sécurité** | Kali Linux |
 
----|---|
-| **Identité et cloud** | Microsoft 365 · Microsoft Entra ID · groupes de sécurité · licences · MFA · accès conditionnel |
-| **Gestion de postes** | Microsoft Intune · jonction à Entra ID · stratégies de conformité · profils de configuration |
-| **Système** | Windows Server 2025 · Active Directory · GPO · Windows 11 |
-| **Virtualisation** | Proxmox VE |
-
 ---
 
 ## Projets
