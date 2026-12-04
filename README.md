@@ -8,7 +8,7 @@
 
 ## À propos
 
-En formation TSSR (technicien systèmes, réseaux et cybersécurité), je vise un poste en **administration systèmes et réseaux**, avec une spécialisation en **cybersécurité**.
+Diplômé d'un bac +2 TSSR (technicien systèmes, réseaux et cybersécurité), je vise un poste en **administration systèmes et réseaux**, avec une spécialisation en **cybersécurité**.
 
 Ma progression passe par la pratique : un lab monté sur un homelab Proxmox et une documentation soignée, où je garde aussi mes erreurs.
 
@@ -37,6 +37,12 @@ Ma progression passe par la pratique : un lab monté sur un homelab Proxmox et u
 - Comparatif Active Directory sur site contre Entra ID et Intune
 
 📁 [`lab-m365`](https://github.com/remideandrade/lab-m365)
+
+---
+
+## Actuellement en train d'apprendre
+
+- Préparation de la certification **CCNA**
 
 ---
 
